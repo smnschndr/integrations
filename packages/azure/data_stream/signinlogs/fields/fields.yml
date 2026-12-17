@@ -80,6 +80,19 @@
           type: keyword
           description: |
             Client app used
+        - name: conditional_access_audiences
+          type: group
+          description: |
+            The audiences evaluated by Conditional Access during the sign-in. Microsoft sends either a list of application IDs or an object; the ingest pipeline normalizes both to a list of objects.
+          fields:
+            - name: application_id
+              type: keyword
+              description: |
+                The application ID of the audience.
+            - name: audience_reasons
+              type: keyword
+              description: |
+                The reasons the application was evaluated as an audience.
         - name: conditional_access_status
           type: keyword
           description: |

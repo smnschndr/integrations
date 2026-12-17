@@ -1,0 +1,1011 @@
+{
+    "expected": [
+        {
+            "@timestamp": "2025-06-10T19:52:50.451Z",
+            "azure": {
+                "correlation_id": "00000000-0000-0000-0000-0000000000c0",
+                "resource": {
+                    "id": "/tenants/00000000-0000-0000-0000-00000000000f/providers/Microsoft.aadiam",
+                    "provider": "Microsoft.aadiam"
+                },
+                "signinlogs": {
+                    "caller_ip_address": "81.2.69.144",
+                    "category": "NonInteractiveUserSignInLogs",
+                    "identity": "Test User",
+                    "operation_name": "Sign-in activity",
+                    "operation_version": "1.0",
+                    "properties": {
+                        "app_display_name": "Azure Portal",
+                        "app_id": "00000000-0000-0000-0000-00000000000a",
+                        "client_app_used": "Browser",
+                        "conditional_access_audiences": [
+                            {
+                                "application_id": "00000000-0000-0000-0000-0000000000a1"
+                            }
+                        ],
+                        "conditional_access_status": "success",
+                        "correlation_id": "00000000-0000-0000-0000-0000000000c0",
+                        "created_at": "2025-06-10T19:51:04.8059493+00:00",
+                        "id": "00000000-0000-0000-0000-0000000000d0",
+                        "is_interactive": false,
+                        "resource_display_name": "Azure Portal",
+                        "resource_id": "00000000-0000-0000-0000-00000000000b",
+                        "status": {
+                            "error_code": 0
+                        },
+                        "user_display_name": "Test User",
+                        "user_id": "00000000-0000-0000-0000-00000000000e",
+                        "user_principal_name": "test.user@example.com",
+                        "user_type": "Member"
+                    },
+                    "result_signature": "SUCCESS",
+                    "result_type": "0"
+                },
+                "tenant_id": "00000000-0000-0000-0000-00000000000f"
+            },
+            "client": {
+                "ip": "81.2.69.144"
+            },
+            "cloud": {
+                "provider": "azure"
+            },
+            "ecs": {
+                "version": "8.11.0"
+            },
+            "event": {
+                "action": "Sign-in activity",
+                "category": [
+                    "authentication"
+                ],
+                "duration": 0,
+                "id": "00000000-0000-0000-0000-0000000000d0",
+                "kind": "event",
+                "original": "{\"Level\":\"4\",\"callerIpAddress\":\"81.2.69.144\",\"category\":\"NonInteractiveUserSignInLogs\",\"correlationId\":\"00000000-0000-0000-0000-0000000000c0\",\"durationMs\":0,\"identity\":\"Test User\",\"location\":\"US\",\"operationName\":\"Sign-in activity\",\"operationVersion\":\"1.0\",\"properties\":{\"appDisplayName\":\"Azure Portal\",\"appId\":\"00000000-0000-0000-0000-00000000000a\",\"clientAppUsed\":\"Browser\",\"conditionalAccessStatus\":\"success\",\"correlationId\":\"00000000-0000-0000-0000-0000000000c0\",\"createdDateTime\":\"2025-06-10T19:51:04.8059493+00:00\",\"id\":\"00000000-0000-0000-0000-0000000000d0\",\"ipAddress\":\"81.2.69.144\",\"isInteractive\":false,\"resourceDisplayName\":\"Azure Portal\",\"resourceId\":\"00000000-0000-0000-0000-00000000000b\",\"userDisplayName\":\"Test User\",\"userId\":\"00000000-0000-0000-0000-00000000000e\",\"userPrincipalName\":\"test.user@example.com\",\"userType\":\"Member\",\"status\":{\"errorCode\":0},\"conditionalAccessAudiences\":[\"00000000-0000-0000-0000-0000000000a1\"]},\"resourceId\":\"/tenants/00000000-0000-0000-0000-00000000000f/providers/Microsoft.aadiam\",\"resultSignature\":\"SUCCESS\",\"resultType\":\"0\",\"tenantId\":\"00000000-0000-0000-0000-00000000000f\",\"time\":\"2025-06-10T19:52:50.4512146Z\"}",
+                "outcome": "success",
+                "type": [
+                    "info"
+                ]
+            },
+            "geo": {
+                "country_iso_code": "US"
+            },
+            "log": {
+                "level": "4"
+            },
+            "related": {
+                "entity": [
+                    "00000000-0000-0000-0000-00000000000a",
+                    "00000000-0000-0000-0000-00000000000b",
+                    "00000000-0000-0000-0000-00000000000e"
+                ],
+                "ip": [
+                    "81.2.69.144"
+                ],
+                "user": [
+                    "00000000-0000-0000-0000-00000000000e",
+                    "test.user@example.com",
+                    "Test User"
+                ]
+            },
+            "source": {
+                "address": "81.2.69.144",
+                "geo": {
+                    "city_name": "London",
+                    "continent_name": "Europe",
+                    "country_iso_code": "GB",
+                    "country_name": "United Kingdom",
+                    "location": {
+                        "lat": 51.5142,
+                        "lon": -0.0931
+                    },
+                    "region_iso_code": "GB-ENG",
+                    "region_name": "England"
+                },
+                "ip": "81.2.69.144"
+            },
+            "tags": [
+                "preserve_original_event"
+            ],
+            "user": {
+                "email": "test.user@example.com",
+                "full_name": "Test User",
+                "id": "00000000-0000-0000-0000-00000000000e",
+                "name": "test.user@example.com"
+            }
+        },
+        {
+            "@timestamp": "2025-06-10T19:52:50.451Z",
+            "azure": {
+                "correlation_id": "00000000-0000-0000-0000-0000000000c1",
+                "resource": {
+                    "id": "/tenants/00000000-0000-0000-0000-00000000000f/providers/Microsoft.aadiam",
+                    "provider": "Microsoft.aadiam"
+                },
+                "signinlogs": {
+                    "caller_ip_address": "81.2.69.144",
+                    "category": "NonInteractiveUserSignInLogs",
+                    "identity": "Test User",
+                    "operation_name": "Sign-in activity",
+                    "operation_version": "1.0",
+                    "properties": {
+                        "app_display_name": "Azure Portal",
+                        "app_id": "00000000-0000-0000-0000-00000000000a",
+                        "client_app_used": "Browser",
+                        "conditional_access_audiences": [
+                            {
+                                "application_id": "00000000-0000-0000-0000-0000000000a1"
+                            },
+                            {
+                                "application_id": "00000000-0000-0000-0000-0000000000a2"
+                            }
+                        ],
+                        "conditional_access_status": "success",
+                        "correlation_id": "00000000-0000-0000-0000-0000000000c1",
+                        "created_at": "2025-06-10T19:51:04.8059493+00:00",
+                        "id": "00000000-0000-0000-0000-0000000000d1",
+                        "is_interactive": false,
+                        "resource_display_name": "Azure Portal",
+                        "resource_id": "00000000-0000-0000-0000-00000000000b",
+                        "status": {
+                            "error_code": 0
+                        },
+                        "user_display_name": "Test User",
+                        "user_id": "00000000-0000-0000-0000-00000000000e",
+                        "user_principal_name": "test.user@example.com",
+                        "user_type": "Member"
+                    },
+                    "result_signature": "SUCCESS",
+                    "result_type": "0"
+                },
+                "tenant_id": "00000000-0000-0000-0000-00000000000f"
+            },
+            "client": {
+                "ip": "81.2.69.144"
+            },
+            "cloud": {
+                "provider": "azure"
+            },
+            "ecs": {
+                "version": "8.11.0"
+            },
+            "event": {
+                "action": "Sign-in activity",
+                "category": [
+                    "authentication"
+                ],
+                "duration": 0,
+                "id": "00000000-0000-0000-0000-0000000000d1",
+                "kind": "event",
+                "original": "{\"Level\":\"4\",\"callerIpAddress\":\"81.2.69.144\",\"category\":\"NonInteractiveUserSignInLogs\",\"correlationId\":\"00000000-0000-0000-0000-0000000000c1\",\"durationMs\":0,\"identity\":\"Test User\",\"location\":\"US\",\"operationName\":\"Sign-in activity\",\"operationVersion\":\"1.0\",\"properties\":{\"appDisplayName\":\"Azure Portal\",\"appId\":\"00000000-0000-0000-0000-00000000000a\",\"clientAppUsed\":\"Browser\",\"conditionalAccessStatus\":\"success\",\"correlationId\":\"00000000-0000-0000-0000-0000000000c1\",\"createdDateTime\":\"2025-06-10T19:51:04.8059493+00:00\",\"id\":\"00000000-0000-0000-0000-0000000000d1\",\"ipAddress\":\"81.2.69.144\",\"isInteractive\":false,\"resourceDisplayName\":\"Azure Portal\",\"resourceId\":\"00000000-0000-0000-0000-00000000000b\",\"userDisplayName\":\"Test User\",\"userId\":\"00000000-0000-0000-0000-00000000000e\",\"userPrincipalName\":\"test.user@example.com\",\"userType\":\"Member\",\"status\":{\"errorCode\":0},\"conditionalAccessAudiences\":[\"00000000-0000-0000-0000-0000000000a1\",\"00000000-0000-0000-0000-0000000000a2\"]},\"resourceId\":\"/tenants/00000000-0000-0000-0000-00000000000f/providers/Microsoft.aadiam\",\"resultSignature\":\"SUCCESS\",\"resultType\":\"0\",\"tenantId\":\"00000000-0000-0000-0000-00000000000f\",\"time\":\"2025-06-10T19:52:50.4512146Z\"}",
+                "outcome": "success",
+                "type": [
+                    "info"
+                ]
+            },
+            "geo": {
+                "country_iso_code": "US"
+            },
+            "log": {
+                "level": "4"
+            },
+            "related": {
+                "entity": [
+                    "00000000-0000-0000-0000-00000000000a",
+                    "00000000-0000-0000-0000-00000000000b",
+                    "00000000-0000-0000-0000-00000000000e"
+                ],
+                "ip": [
+                    "81.2.69.144"
+                ],
+                "user": [
+                    "00000000-0000-0000-0000-00000000000e",
+                    "test.user@example.com",
+                    "Test User"
+                ]
+            },
+            "source": {
+                "address": "81.2.69.144",
+                "geo": {
+                    "city_name": "London",
+                    "continent_name": "Europe",
+                    "country_iso_code": "GB",
+                    "country_name": "United Kingdom",
+                    "location": {
+                        "lat": 51.5142,
+                        "lon": -0.0931
+                    },
+                    "region_iso_code": "GB-ENG",
+                    "region_name": "England"
+                },
+                "ip": "81.2.69.144"
+            },
+            "tags": [
+                "preserve_original_event"
+            ],
+            "user": {
+                "email": "test.user@example.com",
+                "full_name": "Test User",
+                "id": "00000000-0000-0000-0000-00000000000e",
+                "name": "test.user@example.com"
+            }
+        },
+        {
+            "@timestamp": "2025-06-10T19:52:50.451Z",
+            "azure": {
+                "correlation_id": "00000000-0000-0000-0000-0000000000c2",
+                "resource": {
+                    "id": "/tenants/00000000-0000-0000-0000-00000000000f/providers/Microsoft.aadiam",
+                    "provider": "Microsoft.aadiam"
+                },
+                "signinlogs": {
+                    "caller_ip_address": "81.2.69.144",
+                    "category": "NonInteractiveUserSignInLogs",
+                    "identity": "Test User",
+                    "operation_name": "Sign-in activity",
+                    "operation_version": "1.0",
+                    "properties": {
+                        "app_display_name": "Azure Portal",
+                        "app_id": "00000000-0000-0000-0000-00000000000a",
+                        "client_app_used": "Browser",
+                        "conditional_access_audiences": [
+                            {
+                                "application_id": "00000000-0000-0000-0000-0000000000a1",
+                                "audience_reasons": "resourceRequested"
+                            }
+                        ],
+                        "conditional_access_status": "success",
+                        "correlation_id": "00000000-0000-0000-0000-0000000000c2",
+                        "created_at": "2025-06-10T19:51:04.8059493+00:00",
+                        "id": "00000000-0000-0000-0000-0000000000d2",
+                        "is_interactive": false,
+                        "resource_display_name": "Azure Portal",
+                        "resource_id": "00000000-0000-0000-0000-00000000000b",
+                        "status": {
+                            "error_code": 0
+                        },
+                        "user_display_name": "Test User",
+                        "user_id": "00000000-0000-0000-0000-00000000000e",
+                        "user_principal_name": "test.user@example.com",
+                        "user_type": "Member"
+                    },
+                    "result_signature": "SUCCESS",
+                    "result_type": "0"
+                },
+                "tenant_id": "00000000-0000-0000-0000-00000000000f"
+            },
+            "client": {
+                "ip": "81.2.69.144"
+            },
+            "cloud": {
+                "provider": "azure"
+            },
+            "ecs": {
+                "version": "8.11.0"
+            },
+            "event": {
+                "action": "Sign-in activity",
+                "category": [
+                    "authentication"
+                ],
+                "duration": 0,
+                "id": "00000000-0000-0000-0000-0000000000d2",
+                "kind": "event",
+                "original": "{\"Level\":\"4\",\"callerIpAddress\":\"81.2.69.144\",\"category\":\"NonInteractiveUserSignInLogs\",\"correlationId\":\"00000000-0000-0000-0000-0000000000c2\",\"durationMs\":0,\"identity\":\"Test User\",\"location\":\"US\",\"operationName\":\"Sign-in activity\",\"operationVersion\":\"1.0\",\"properties\":{\"appDisplayName\":\"Azure Portal\",\"appId\":\"00000000-0000-0000-0000-00000000000a\",\"clientAppUsed\":\"Browser\",\"conditionalAccessStatus\":\"success\",\"correlationId\":\"00000000-0000-0000-0000-0000000000c2\",\"createdDateTime\":\"2025-06-10T19:51:04.8059493+00:00\",\"id\":\"00000000-0000-0000-0000-0000000000d2\",\"ipAddress\":\"81.2.69.144\",\"isInteractive\":false,\"resourceDisplayName\":\"Azure Portal\",\"resourceId\":\"00000000-0000-0000-0000-00000000000b\",\"userDisplayName\":\"Test User\",\"userId\":\"00000000-0000-0000-0000-00000000000e\",\"userPrincipalName\":\"test.user@example.com\",\"userType\":\"Member\",\"status\":{\"errorCode\":0},\"conditionalAccessAudiences\":{\"applicationId\":\"00000000-0000-0000-0000-0000000000a1\",\"audienceReasons\":\"resourceRequested\"}},\"resourceId\":\"/tenants/00000000-0000-0000-0000-00000000000f/providers/Microsoft.aadiam\",\"resultSignature\":\"SUCCESS\",\"resultType\":\"0\",\"tenantId\":\"00000000-0000-0000-0000-00000000000f\",\"time\":\"2025-06-10T19:52:50.4512146Z\"}",
+                "outcome": "success",
+                "type": [
+                    "info"
+                ]
+            },
+            "geo": {
+                "country_iso_code": "US"
+            },
+            "log": {
+                "level": "4"
+            },
+            "related": {
+                "entity": [
+                    "00000000-0000-0000-0000-00000000000a",
+                    "00000000-0000-0000-0000-00000000000b",
+                    "00000000-0000-0000-0000-00000000000e"
+                ],
+                "ip": [
+                    "81.2.69.144"
+                ],
+                "user": [
+                    "00000000-0000-0000-0000-00000000000e",
+                    "test.user@example.com",
+                    "Test User"
+                ]
+            },
+            "source": {
+                "address": "81.2.69.144",
+                "geo": {
+                    "city_name": "London",
+                    "continent_name": "Europe",
+                    "country_iso_code": "GB",
+                    "country_name": "United Kingdom",
+                    "location": {
+                        "lat": 51.5142,
+                        "lon": -0.0931
+                    },
+                    "region_iso_code": "GB-ENG",
+                    "region_name": "England"
+                },
+                "ip": "81.2.69.144"
+            },
+            "tags": [
+                "preserve_original_event"
+            ],
+            "user": {
+                "email": "test.user@example.com",
+                "full_name": "Test User",
+                "id": "00000000-0000-0000-0000-00000000000e",
+                "name": "test.user@example.com"
+            }
+        },
+        {
+            "@timestamp": "2025-06-10T19:52:50.451Z",
+            "azure": {
+                "correlation_id": "00000000-0000-0000-0000-0000000000c3",
+                "resource": {
+                    "id": "/tenants/00000000-0000-0000-0000-00000000000f/providers/Microsoft.aadiam",
+                    "provider": "Microsoft.aadiam"
+                },
+                "signinlogs": {
+                    "caller_ip_address": "81.2.69.144",
+                    "category": "NonInteractiveUserSignInLogs",
+                    "identity": "Test User",
+                    "operation_name": "Sign-in activity",
+                    "operation_version": "1.0",
+                    "properties": {
+                        "app_display_name": "Azure Portal",
+                        "app_id": "00000000-0000-0000-0000-00000000000a",
+                        "client_app_used": "Browser",
+                        "conditional_access_audiences": [
+                            {
+                                "application_id": "00000000-0000-0000-0000-0000000000a1"
+                            }
+                        ],
+                        "conditional_access_status": "success",
+                        "correlation_id": "00000000-0000-0000-0000-0000000000c3",
+                        "created_at": "2025-06-10T19:51:04.8059493+00:00",
+                        "id": "00000000-0000-0000-0000-0000000000d3",
+                        "is_interactive": false,
+                        "resource_display_name": "Azure Portal",
+                        "resource_id": "00000000-0000-0000-0000-00000000000b",
+                        "status": {
+                            "error_code": 0
+                        },
+                        "user_display_name": "Test User",
+                        "user_id": "00000000-0000-0000-0000-00000000000e",
+                        "user_principal_name": "test.user@example.com",
+                        "user_type": "Member"
+                    },
+                    "result_signature": "SUCCESS",
+                    "result_type": "0"
+                },
+                "tenant_id": "00000000-0000-0000-0000-00000000000f"
+            },
+            "client": {
+                "ip": "81.2.69.144"
+            },
+            "cloud": {
+                "provider": "azure"
+            },
+            "ecs": {
+                "version": "8.11.0"
+            },
+            "event": {
+                "action": "Sign-in activity",
+                "category": [
+                    "authentication"
+                ],
+                "duration": 0,
+                "id": "00000000-0000-0000-0000-0000000000d3",
+                "kind": "event",
+                "original": "{\"Level\":\"4\",\"callerIpAddress\":\"81.2.69.144\",\"category\":\"NonInteractiveUserSignInLogs\",\"correlationId\":\"00000000-0000-0000-0000-0000000000c3\",\"durationMs\":0,\"identity\":\"Test User\",\"location\":\"US\",\"operationName\":\"Sign-in activity\",\"operationVersion\":\"1.0\",\"properties\":{\"appDisplayName\":\"Azure Portal\",\"appId\":\"00000000-0000-0000-0000-00000000000a\",\"clientAppUsed\":\"Browser\",\"conditionalAccessStatus\":\"success\",\"correlationId\":\"00000000-0000-0000-0000-0000000000c3\",\"createdDateTime\":\"2025-06-10T19:51:04.8059493+00:00\",\"id\":\"00000000-0000-0000-0000-0000000000d3\",\"ipAddress\":\"81.2.69.144\",\"isInteractive\":false,\"resourceDisplayName\":\"Azure Portal\",\"resourceId\":\"00000000-0000-0000-0000-00000000000b\",\"userDisplayName\":\"Test User\",\"userId\":\"00000000-0000-0000-0000-00000000000e\",\"userPrincipalName\":\"test.user@example.com\",\"userType\":\"Member\",\"status\":{\"errorCode\":0},\"conditionalAccessAudiences\":{\"applicationId\":\"00000000-0000-0000-0000-0000000000a1\"}},\"resourceId\":\"/tenants/00000000-0000-0000-0000-00000000000f/providers/Microsoft.aadiam\",\"resultSignature\":\"SUCCESS\",\"resultType\":\"0\",\"tenantId\":\"00000000-0000-0000-0000-00000000000f\",\"time\":\"2025-06-10T19:52:50.4512146Z\"}",
+                "outcome": "success",
+                "type": [
+                    "info"
+                ]
+            },
+            "geo": {
+                "country_iso_code": "US"
+            },
+            "log": {
+                "level": "4"
+            },
+            "related": {
+                "entity": [
+                    "00000000-0000-0000-0000-00000000000a",
+                    "00000000-0000-0000-0000-00000000000b",
+                    "00000000-0000-0000-0000-00000000000e"
+                ],
+                "ip": [
+                    "81.2.69.144"
+                ],
+                "user": [
+                    "00000000-0000-0000-0000-00000000000e",
+                    "test.user@example.com",
+                    "Test User"
+                ]
+            },
+            "source": {
+                "address": "81.2.69.144",
+                "geo": {
+                    "city_name": "London",
+                    "continent_name": "Europe",
+                    "country_iso_code": "GB",
+                    "country_name": "United Kingdom",
+                    "location": {
+                        "lat": 51.5142,
+                        "lon": -0.0931
+                    },
+                    "region_iso_code": "GB-ENG",
+                    "region_name": "England"
+                },
+                "ip": "81.2.69.144"
+            },
+            "tags": [
+                "preserve_original_event"
+            ],
+            "user": {
+                "email": "test.user@example.com",
+                "full_name": "Test User",
+                "id": "00000000-0000-0000-0000-00000000000e",
+                "name": "test.user@example.com"
+            }
+        },
+        {
+            "@timestamp": "2025-06-10T19:52:50.451Z",
+            "azure": {
+                "correlation_id": "00000000-0000-0000-0000-0000000000c4",
+                "resource": {
+                    "id": "/tenants/00000000-0000-0000-0000-00000000000f/providers/Microsoft.aadiam",
+                    "provider": "Microsoft.aadiam"
+                },
+                "signinlogs": {
+                    "caller_ip_address": "81.2.69.144",
+                    "category": "NonInteractiveUserSignInLogs",
+                    "identity": "Test User",
+                    "operation_name": "Sign-in activity",
+                    "operation_version": "1.0",
+                    "properties": {
+                        "app_display_name": "Azure Portal",
+                        "app_id": "00000000-0000-0000-0000-00000000000a",
+                        "client_app_used": "Browser",
+                        "conditional_access_audiences": [
+                            {
+                                "application_id": "00000000-0000-0000-0000-0000000000a1",
+                                "audience_reasons": [
+                                    "resourceRequested"
+                                ]
+                            },
+                            {
+                                "application_id": "00000000-0000-0000-0000-0000000000a2"
+                            }
+                        ],
+                        "conditional_access_status": "success",
+                        "correlation_id": "00000000-0000-0000-0000-0000000000c4",
+                        "created_at": "2025-06-10T19:51:04.8059493+00:00",
+                        "id": "00000000-0000-0000-0000-0000000000d4",
+                        "is_interactive": false,
+                        "resource_display_name": "Azure Portal",
+                        "resource_id": "00000000-0000-0000-0000-00000000000b",
+                        "status": {
+                            "error_code": 0
+                        },
+                        "user_display_name": "Test User",
+                        "user_id": "00000000-0000-0000-0000-00000000000e",
+                        "user_principal_name": "test.user@example.com",
+                        "user_type": "Member"
+                    },
+                    "result_signature": "SUCCESS",
+                    "result_type": "0"
+                },
+                "tenant_id": "00000000-0000-0000-0000-00000000000f"
+            },
+            "client": {
+                "ip": "81.2.69.144"
+            },
+            "cloud": {
+                "provider": "azure"
+            },
+            "ecs": {
+                "version": "8.11.0"
+            },
+            "event": {
+                "action": "Sign-in activity",
+                "category": [
+                    "authentication"
+                ],
+                "duration": 0,
+                "id": "00000000-0000-0000-0000-0000000000d4",
+                "kind": "event",
+                "original": "{\"Level\":\"4\",\"callerIpAddress\":\"81.2.69.144\",\"category\":\"NonInteractiveUserSignInLogs\",\"correlationId\":\"00000000-0000-0000-0000-0000000000c4\",\"durationMs\":0,\"identity\":\"Test User\",\"location\":\"US\",\"operationName\":\"Sign-in activity\",\"operationVersion\":\"1.0\",\"properties\":{\"appDisplayName\":\"Azure Portal\",\"appId\":\"00000000-0000-0000-0000-00000000000a\",\"clientAppUsed\":\"Browser\",\"conditionalAccessStatus\":\"success\",\"correlationId\":\"00000000-0000-0000-0000-0000000000c4\",\"createdDateTime\":\"2025-06-10T19:51:04.8059493+00:00\",\"id\":\"00000000-0000-0000-0000-0000000000d4\",\"ipAddress\":\"81.2.69.144\",\"isInteractive\":false,\"resourceDisplayName\":\"Azure Portal\",\"resourceId\":\"00000000-0000-0000-0000-00000000000b\",\"userDisplayName\":\"Test User\",\"userId\":\"00000000-0000-0000-0000-00000000000e\",\"userPrincipalName\":\"test.user@example.com\",\"userType\":\"Member\",\"status\":{\"errorCode\":0},\"conditionalAccessAudiences\":[{\"applicationId\":\"00000000-0000-0000-0000-0000000000a1\",\"audienceReasons\":[\"resourceRequested\"]},{\"applicationId\":\"00000000-0000-0000-0000-0000000000a2\"}]},\"resourceId\":\"/tenants/00000000-0000-0000-0000-00000000000f/providers/Microsoft.aadiam\",\"resultSignature\":\"SUCCESS\",\"resultType\":\"0\",\"tenantId\":\"00000000-0000-0000-0000-00000000000f\",\"time\":\"2025-06-10T19:52:50.4512146Z\"}",
+                "outcome": "success",
+                "type": [
+                    "info"
+                ]
+            },
+            "geo": {
+                "country_iso_code": "US"
+            },
+            "log": {
+                "level": "4"
+            },
+            "related": {
+                "entity": [
+                    "00000000-0000-0000-0000-00000000000a",
+                    "00000000-0000-0000-0000-00000000000b",
+                    "00000000-0000-0000-0000-00000000000e"
+                ],
+                "ip": [
+                    "81.2.69.144"
+                ],
+                "user": [
+                    "00000000-0000-0000-0000-00000000000e",
+                    "test.user@example.com",
+                    "Test User"
+                ]
+            },
+            "source": {
+                "address": "81.2.69.144",
+                "geo": {
+                    "city_name": "London",
+                    "continent_name": "Europe",
+                    "country_iso_code": "GB",
+                    "country_name": "United Kingdom",
+                    "location": {
+                        "lat": 51.5142,
+                        "lon": -0.0931
+                    },
+                    "region_iso_code": "GB-ENG",
+                    "region_name": "England"
+                },
+                "ip": "81.2.69.144"
+            },
+            "tags": [
+                "preserve_original_event"
+            ],
+            "user": {
+                "email": "test.user@example.com",
+                "full_name": "Test User",
+                "id": "00000000-0000-0000-0000-00000000000e",
+                "name": "test.user@example.com"
+            }
+        },
+        {
+            "@timestamp": "2025-06-10T19:52:50.451Z",
+            "azure": {
+                "correlation_id": "00000000-0000-0000-0000-0000000000c5",
+                "resource": {
+                    "id": "/tenants/00000000-0000-0000-0000-00000000000f/providers/Microsoft.aadiam",
+                    "provider": "Microsoft.aadiam"
+                },
+                "signinlogs": {
+                    "caller_ip_address": "81.2.69.144",
+                    "category": "NonInteractiveUserSignInLogs",
+                    "identity": "Test User",
+                    "operation_name": "Sign-in activity",
+                    "operation_version": "1.0",
+                    "properties": {
+                        "app_display_name": "Azure Portal",
+                        "app_id": "00000000-0000-0000-0000-00000000000a",
+                        "client_app_used": "Browser",
+                        "conditional_access_status": "success",
+                        "correlation_id": "00000000-0000-0000-0000-0000000000c5",
+                        "created_at": "2025-06-10T19:51:04.8059493+00:00",
+                        "id": "00000000-0000-0000-0000-0000000000d5",
+                        "is_interactive": false,
+                        "resource_display_name": "Azure Portal",
+                        "resource_id": "00000000-0000-0000-0000-00000000000b",
+                        "status": {
+                            "error_code": 0
+                        },
+                        "user_display_name": "Test User",
+                        "user_id": "00000000-0000-0000-0000-00000000000e",
+                        "user_principal_name": "test.user@example.com",
+                        "user_type": "Member"
+                    },
+                    "result_signature": "SUCCESS",
+                    "result_type": "0"
+                },
+                "tenant_id": "00000000-0000-0000-0000-00000000000f"
+            },
+            "client": {
+                "ip": "81.2.69.144"
+            },
+            "cloud": {
+                "provider": "azure"
+            },
+            "ecs": {
+                "version": "8.11.0"
+            },
+            "event": {
+                "action": "Sign-in activity",
+                "category": [
+                    "authentication"
+                ],
+                "duration": 0,
+                "id": "00000000-0000-0000-0000-0000000000d5",
+                "kind": "event",
+                "original": "{\"Level\":\"4\",\"callerIpAddress\":\"81.2.69.144\",\"category\":\"NonInteractiveUserSignInLogs\",\"correlationId\":\"00000000-0000-0000-0000-0000000000c5\",\"durationMs\":0,\"identity\":\"Test User\",\"location\":\"US\",\"operationName\":\"Sign-in activity\",\"operationVersion\":\"1.0\",\"properties\":{\"appDisplayName\":\"Azure Portal\",\"appId\":\"00000000-0000-0000-0000-00000000000a\",\"clientAppUsed\":\"Browser\",\"conditionalAccessStatus\":\"success\",\"correlationId\":\"00000000-0000-0000-0000-0000000000c5\",\"createdDateTime\":\"2025-06-10T19:51:04.8059493+00:00\",\"id\":\"00000000-0000-0000-0000-0000000000d5\",\"ipAddress\":\"81.2.69.144\",\"isInteractive\":false,\"resourceDisplayName\":\"Azure Portal\",\"resourceId\":\"00000000-0000-0000-0000-00000000000b\",\"userDisplayName\":\"Test User\",\"userId\":\"00000000-0000-0000-0000-00000000000e\",\"userPrincipalName\":\"test.user@example.com\",\"userType\":\"Member\",\"status\":{\"errorCode\":0},\"conditionalAccessAudiences\":[]},\"resourceId\":\"/tenants/00000000-0000-0000-0000-00000000000f/providers/Microsoft.aadiam\",\"resultSignature\":\"SUCCESS\",\"resultType\":\"0\",\"tenantId\":\"00000000-0000-0000-0000-00000000000f\",\"time\":\"2025-06-10T19:52:50.4512146Z\"}",
+                "outcome": "success",
+                "type": [
+                    "info"
+                ]
+            },
+            "geo": {
+                "country_iso_code": "US"
+            },
+            "log": {
+                "level": "4"
+            },
+            "related": {
+                "entity": [
+                    "00000000-0000-0000-0000-00000000000a",
+                    "00000000-0000-0000-0000-00000000000b",
+                    "00000000-0000-0000-0000-00000000000e"
+                ],
+                "ip": [
+                    "81.2.69.144"
+                ],
+                "user": [
+                    "00000000-0000-0000-0000-00000000000e",
+                    "test.user@example.com",
+                    "Test User"
+                ]
+            },
+            "source": {
+                "address": "81.2.69.144",
+                "geo": {
+                    "city_name": "London",
+                    "continent_name": "Europe",
+                    "country_iso_code": "GB",
+                    "country_name": "United Kingdom",
+                    "location": {
+                        "lat": 51.5142,
+                        "lon": -0.0931
+                    },
+                    "region_iso_code": "GB-ENG",
+                    "region_name": "England"
+                },
+                "ip": "81.2.69.144"
+            },
+            "tags": [
+                "preserve_original_event"
+            ],
+            "user": {
+                "email": "test.user@example.com",
+                "full_name": "Test User",
+                "id": "00000000-0000-0000-0000-00000000000e",
+                "name": "test.user@example.com"
+            }
+        },
+        {
+            "@timestamp": "2025-06-10T19:52:50.451Z",
+            "azure": {
+                "correlation_id": "00000000-0000-0000-0000-0000000000c6",
+                "resource": {
+                    "id": "/tenants/00000000-0000-0000-0000-00000000000f/providers/Microsoft.aadiam",
+                    "provider": "Microsoft.aadiam"
+                },
+                "signinlogs": {
+                    "caller_ip_address": "81.2.69.144",
+                    "category": "NonInteractiveUserSignInLogs",
+                    "identity": "Test User",
+                    "operation_name": "Sign-in activity",
+                    "operation_version": "1.0",
+                    "properties": {
+                        "app_display_name": "Azure Portal",
+                        "app_id": "00000000-0000-0000-0000-00000000000a",
+                        "client_app_used": "Browser",
+                        "conditional_access_status": "success",
+                        "correlation_id": "00000000-0000-0000-0000-0000000000c6",
+                        "created_at": "2025-06-10T19:51:04.8059493+00:00",
+                        "id": "00000000-0000-0000-0000-0000000000d6",
+                        "is_interactive": false,
+                        "resource_display_name": "Azure Portal",
+                        "resource_id": "00000000-0000-0000-0000-00000000000b",
+                        "status": {
+                            "error_code": 0
+                        },
+                        "user_display_name": "Test User",
+                        "user_id": "00000000-0000-0000-0000-00000000000e",
+                        "user_principal_name": "test.user@example.com",
+                        "user_type": "Member"
+                    },
+                    "result_signature": "SUCCESS",
+                    "result_type": "0"
+                },
+                "tenant_id": "00000000-0000-0000-0000-00000000000f"
+            },
+            "client": {
+                "ip": "81.2.69.144"
+            },
+            "cloud": {
+                "provider": "azure"
+            },
+            "ecs": {
+                "version": "8.11.0"
+            },
+            "event": {
+                "action": "Sign-in activity",
+                "category": [
+                    "authentication"
+                ],
+                "duration": 0,
+                "id": "00000000-0000-0000-0000-0000000000d6",
+                "kind": "event",
+                "original": "{\"Level\":\"4\",\"callerIpAddress\":\"81.2.69.144\",\"category\":\"NonInteractiveUserSignInLogs\",\"correlationId\":\"00000000-0000-0000-0000-0000000000c6\",\"durationMs\":0,\"identity\":\"Test User\",\"location\":\"US\",\"operationName\":\"Sign-in activity\",\"operationVersion\":\"1.0\",\"properties\":{\"appDisplayName\":\"Azure Portal\",\"appId\":\"00000000-0000-0000-0000-00000000000a\",\"clientAppUsed\":\"Browser\",\"conditionalAccessStatus\":\"success\",\"correlationId\":\"00000000-0000-0000-0000-0000000000c6\",\"createdDateTime\":\"2025-06-10T19:51:04.8059493+00:00\",\"id\":\"00000000-0000-0000-0000-0000000000d6\",\"ipAddress\":\"81.2.69.144\",\"isInteractive\":false,\"resourceDisplayName\":\"Azure Portal\",\"resourceId\":\"00000000-0000-0000-0000-00000000000b\",\"userDisplayName\":\"Test User\",\"userId\":\"00000000-0000-0000-0000-00000000000e\",\"userPrincipalName\":\"test.user@example.com\",\"userType\":\"Member\",\"status\":{\"errorCode\":0},\"conditionalAccessAudiences\":\"\"},\"resourceId\":\"/tenants/00000000-0000-0000-0000-00000000000f/providers/Microsoft.aadiam\",\"resultSignature\":\"SUCCESS\",\"resultType\":\"0\",\"tenantId\":\"00000000-0000-0000-0000-00000000000f\",\"time\":\"2025-06-10T19:52:50.4512146Z\"}",
+                "outcome": "success",
+                "type": [
+                    "info"
+                ]
+            },
+            "geo": {
+                "country_iso_code": "US"
+            },
+            "log": {
+                "level": "4"
+            },
+            "related": {
+                "entity": [
+                    "00000000-0000-0000-0000-00000000000a",
+                    "00000000-0000-0000-0000-00000000000b",
+                    "00000000-0000-0000-0000-00000000000e"
+                ],
+                "ip": [
+                    "81.2.69.144"
+                ],
+                "user": [
+                    "00000000-0000-0000-0000-00000000000e",
+                    "test.user@example.com",
+                    "Test User"
+                ]
+            },
+            "source": {
+                "address": "81.2.69.144",
+                "geo": {
+                    "city_name": "London",
+                    "continent_name": "Europe",
+                    "country_iso_code": "GB",
+                    "country_name": "United Kingdom",
+                    "location": {
+                        "lat": 51.5142,
+                        "lon": -0.0931
+                    },
+                    "region_iso_code": "GB-ENG",
+                    "region_name": "England"
+                },
+                "ip": "81.2.69.144"
+            },
+            "tags": [
+                "preserve_original_event"
+            ],
+            "user": {
+                "email": "test.user@example.com",
+                "full_name": "Test User",
+                "id": "00000000-0000-0000-0000-00000000000e",
+                "name": "test.user@example.com"
+            }
+        },
+        {
+            "@timestamp": "2025-06-10T19:52:50.451Z",
+            "azure": {
+                "correlation_id": "00000000-0000-0000-0000-0000000000c7",
+                "resource": {
+                    "id": "/tenants/00000000-0000-0000-0000-00000000000f/providers/Microsoft.aadiam",
+                    "provider": "Microsoft.aadiam"
+                },
+                "signinlogs": {
+                    "caller_ip_address": "81.2.69.144",
+                    "category": "NonInteractiveUserSignInLogs",
+                    "identity": "Test User",
+                    "operation_name": "Sign-in activity",
+                    "operation_version": "1.0",
+                    "properties": {
+                        "app_display_name": "Azure Portal",
+                        "app_id": "00000000-0000-0000-0000-00000000000a",
+                        "client_app_used": "Browser",
+                        "conditional_access_status": "success",
+                        "correlation_id": "00000000-0000-0000-0000-0000000000c7",
+                        "created_at": "2025-06-10T19:51:04.8059493+00:00",
+                        "id": "00000000-0000-0000-0000-0000000000d7",
+                        "is_interactive": false,
+                        "resource_display_name": "Azure Portal",
+                        "resource_id": "00000000-0000-0000-0000-00000000000b",
+                        "status": {
+                            "error_code": 0
+                        },
+                        "user_display_name": "Test User",
+                        "user_id": "00000000-0000-0000-0000-00000000000e",
+                        "user_principal_name": "test.user@example.com",
+                        "user_type": "Member"
+                    },
+                    "result_signature": "SUCCESS",
+                    "result_type": "0"
+                },
+                "tenant_id": "00000000-0000-0000-0000-00000000000f"
+            },
+            "client": {
+                "ip": "81.2.69.144"
+            },
+            "cloud": {
+                "provider": "azure"
+            },
+            "ecs": {
+                "version": "8.11.0"
+            },
+            "event": {
+                "action": "Sign-in activity",
+                "category": [
+                    "authentication"
+                ],
+                "duration": 0,
+                "id": "00000000-0000-0000-0000-0000000000d7",
+                "kind": "event",
+                "original": "{\"Level\":\"4\",\"callerIpAddress\":\"81.2.69.144\",\"category\":\"NonInteractiveUserSignInLogs\",\"correlationId\":\"00000000-0000-0000-0000-0000000000c7\",\"durationMs\":0,\"identity\":\"Test User\",\"location\":\"US\",\"operationName\":\"Sign-in activity\",\"operationVersion\":\"1.0\",\"properties\":{\"appDisplayName\":\"Azure Portal\",\"appId\":\"00000000-0000-0000-0000-00000000000a\",\"clientAppUsed\":\"Browser\",\"conditionalAccessStatus\":\"success\",\"correlationId\":\"00000000-0000-0000-0000-0000000000c7\",\"createdDateTime\":\"2025-06-10T19:51:04.8059493+00:00\",\"id\":\"00000000-0000-0000-0000-0000000000d7\",\"ipAddress\":\"81.2.69.144\",\"isInteractive\":false,\"resourceDisplayName\":\"Azure Portal\",\"resourceId\":\"00000000-0000-0000-0000-00000000000b\",\"userDisplayName\":\"Test User\",\"userId\":\"00000000-0000-0000-0000-00000000000e\",\"userPrincipalName\":\"test.user@example.com\",\"userType\":\"Member\",\"status\":{\"errorCode\":0},\"conditionalAccessAudiences\":{}},\"resourceId\":\"/tenants/00000000-0000-0000-0000-00000000000f/providers/Microsoft.aadiam\",\"resultSignature\":\"SUCCESS\",\"resultType\":\"0\",\"tenantId\":\"00000000-0000-0000-0000-00000000000f\",\"time\":\"2025-06-10T19:52:50.4512146Z\"}",
+                "outcome": "success",
+                "type": [
+                    "info"
+                ]
+            },
+            "geo": {
+                "country_iso_code": "US"
+            },
+            "log": {
+                "level": "4"
+            },
+            "related": {
+                "entity": [
+                    "00000000-0000-0000-0000-00000000000a",
+                    "00000000-0000-0000-0000-00000000000b",
+                    "00000000-0000-0000-0000-00000000000e"
+                ],
+                "ip": [
+                    "81.2.69.144"
+                ],
+                "user": [
+                    "00000000-0000-0000-0000-00000000000e",
+                    "test.user@example.com",
+                    "Test User"
+                ]
+            },
+            "source": {
+                "address": "81.2.69.144",
+                "geo": {
+                    "city_name": "London",
+                    "continent_name": "Europe",
+                    "country_iso_code": "GB",
+                    "country_name": "United Kingdom",
+                    "location": {
+                        "lat": 51.5142,
+                        "lon": -0.0931
+                    },
+                    "region_iso_code": "GB-ENG",
+                    "region_name": "England"
+                },
+                "ip": "81.2.69.144"
+            },
+            "tags": [
+                "preserve_original_event"
+            ],
+            "user": {
+                "email": "test.user@example.com",
+                "full_name": "Test User",
+                "id": "00000000-0000-0000-0000-00000000000e",
+                "name": "test.user@example.com"
+            }
+        },
+        {
+            "@timestamp": "2025-06-10T19:52:50.451Z",
+            "azure": {
+                "correlation_id": "00000000-0000-0000-0000-0000000000c8",
+                "resource": {
+                    "id": "/tenants/00000000-0000-0000-0000-00000000000f/providers/Microsoft.aadiam",
+                    "provider": "Microsoft.aadiam"
+                },
+                "signinlogs": {
+                    "caller_ip_address": "81.2.69.144",
+                    "category": "NonInteractiveUserSignInLogs",
+                    "identity": "Test User",
+                    "operation_name": "Sign-in activity",
+                    "operation_version": "1.0",
+                    "properties": {
+                        "app_display_name": "Azure Portal",
+                        "app_id": "00000000-0000-0000-0000-00000000000a",
+                        "client_app_used": "Browser",
+                        "conditional_access_status": "success",
+                        "correlation_id": "00000000-0000-0000-0000-0000000000c8",
+                        "created_at": "2025-06-10T19:51:04.8059493+00:00",
+                        "id": "00000000-0000-0000-0000-0000000000d8",
+                        "is_interactive": false,
+                        "resource_display_name": "Azure Portal",
+                        "resource_id": "00000000-0000-0000-0000-00000000000b",
+                        "status": {
+                            "error_code": 0
+                        },
+                        "user_display_name": "Test User",
+                        "user_id": "00000000-0000-0000-0000-00000000000e",
+                        "user_principal_name": "test.user@example.com",
+                        "user_type": "Member"
+                    },
+                    "result_signature": "SUCCESS",
+                    "result_type": "0"
+                },
+                "tenant_id": "00000000-0000-0000-0000-00000000000f"
+            },
+            "client": {
+                "ip": "81.2.69.144"
+            },
+            "cloud": {
+                "provider": "azure"
+            },
+            "ecs": {
+                "version": "8.11.0"
+            },
+            "event": {
+                "action": "Sign-in activity",
+                "category": [
+                    "authentication"
+                ],
+                "duration": 0,
+                "id": "00000000-0000-0000-0000-0000000000d8",
+                "kind": "event",
+                "original": "{\"Level\":\"4\",\"callerIpAddress\":\"81.2.69.144\",\"category\":\"NonInteractiveUserSignInLogs\",\"correlationId\":\"00000000-0000-0000-0000-0000000000c8\",\"durationMs\":0,\"identity\":\"Test User\",\"location\":\"US\",\"operationName\":\"Sign-in activity\",\"operationVersion\":\"1.0\",\"properties\":{\"appDisplayName\":\"Azure Portal\",\"appId\":\"00000000-0000-0000-0000-00000000000a\",\"clientAppUsed\":\"Browser\",\"conditionalAccessStatus\":\"success\",\"correlationId\":\"00000000-0000-0000-0000-0000000000c8\",\"createdDateTime\":\"2025-06-10T19:51:04.8059493+00:00\",\"id\":\"00000000-0000-0000-0000-0000000000d8\",\"ipAddress\":\"81.2.69.144\",\"isInteractive\":false,\"resourceDisplayName\":\"Azure Portal\",\"resourceId\":\"00000000-0000-0000-0000-00000000000b\",\"userDisplayName\":\"Test User\",\"userId\":\"00000000-0000-0000-0000-00000000000e\",\"userPrincipalName\":\"test.user@example.com\",\"userType\":\"Member\",\"status\":{\"errorCode\":0}},\"resourceId\":\"/tenants/00000000-0000-0000-0000-00000000000f/providers/Microsoft.aadiam\",\"resultSignature\":\"SUCCESS\",\"resultType\":\"0\",\"tenantId\":\"00000000-0000-0000-0000-00000000000f\",\"time\":\"2025-06-10T19:52:50.4512146Z\"}",
+                "outcome": "success",
+                "type": [
+                    "info"
+                ]
+            },
+            "geo": {
+                "country_iso_code": "US"
+            },
+            "log": {
+                "level": "4"
+            },
+            "related": {
+                "entity": [
+                    "00000000-0000-0000-0000-00000000000a",
+                    "00000000-0000-0000-0000-00000000000b",
+                    "00000000-0000-0000-0000-00000000000e"
+                ],
+                "ip": [
+                    "81.2.69.144"
+                ],
+                "user": [
+                    "00000000-0000-0000-0000-00000000000e",
+                    "test.user@example.com",
+                    "Test User"
+                ]
+            },
+            "source": {
+                "address": "81.2.69.144",
+                "geo": {
+                    "city_name": "London",
+                    "continent_name": "Europe",
+                    "country_iso_code": "GB",
+                    "country_name": "United Kingdom",
+                    "location": {
+                        "lat": 51.5142,
+                        "lon": -0.0931
+                    },
+                    "region_iso_code": "GB-ENG",
+                    "region_name": "England"
+                },
+                "ip": "81.2.69.144"
+            },
+            "tags": [
+                "preserve_original_event"
+            ],
+            "user": {
+                "email": "test.user@example.com",
+                "full_name": "Test User",
+                "id": "00000000-0000-0000-0000-00000000000e",
+                "name": "test.user@example.com"
+            }
+        }
+    ]
+}

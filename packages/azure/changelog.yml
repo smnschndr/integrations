@@ -1,3 +1,8 @@
+- version: "1.41.3"
+  changes:
+    - description: Normalize `azure.signinlogs.properties.conditional_access_audiences` in the signinlogs data stream to a list of objects with `application_id` and `audience_reasons`, and declare the field. Microsoft sends it as a list of application IDs or as an object, which caused mapping conflicts and dropped events. Indices created before this version keep their dynamic mapping of the field until the data stream rolls over.
+      type: bugfix
+      link: https://github.com/elastic/integrations/pull/99999
 - version: "1.41.1"
   changes:
     - description: Convert `durationMs` to a `long` before nanosecond scaling in the `auditlogs`, `signinlogs`, and `platformlogs` data streams. Numeric values of 2148 ms or more no longer overflow to a negative `event.duration` in `auditlogs` and `signinlogs`, and numeric `durationMs` values in `platformlogs` now populate `event.duration` instead of being dropped.

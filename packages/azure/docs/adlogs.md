@@ -242,6 +242,8 @@ Please refer to the following [document](https://www.elastic.co/guide/en/ecs/cur
 | azure.signinlogs.properties.authentication_requirement_policies | Set of CA policies that apply to this sign-in, each as CA: policy name, and/or MFA: Per-user | flattened |
 | azure.signinlogs.properties.autonomous_system_number | Autonomous system number. | long |
 | azure.signinlogs.properties.client_app_used | Client app used | keyword |
+| azure.signinlogs.properties.conditional_access_audiences.application_id | The application ID of the audience. | keyword |
+| azure.signinlogs.properties.conditional_access_audiences.audience_reasons | The reasons the application was evaluated as an audience. | keyword |
 | azure.signinlogs.properties.conditional_access_status | Conditional access status | keyword |
 | azure.signinlogs.properties.correlation_id | Correlation ID | keyword |
 | azure.signinlogs.properties.created_at | Date and time (UTC) the sign-in was initiated. | date |

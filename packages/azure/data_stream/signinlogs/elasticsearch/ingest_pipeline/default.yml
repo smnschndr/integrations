@@ -276,6 +276,46 @@ processors:
         }
         ctx.azure.signinlogs.properties.authentication_processing_details = tmp;
       if: ctx.azure?.signinlogs?.properties?.authentication_processing_details != null && ctx.azure.signinlogs.properties.authentication_processing_details instanceof List
+  - script:
+      tag: script_normalize_conditional_access_audiences
+      description: >-
+        Normalizes `azure.signinlogs.properties.conditional_access_audiences` to a list of objects with
+        `application_id` and `audience_reasons`. Microsoft sends a list of application IDs (strings),
+        a single object, or a list of objects; a stable shape avoids mapping conflicts.
+        Empty values are removed.
+      lang: painless
+      if: ctx.azure?.signinlogs?.properties?.conditional_access_audiences != null
+      source: |
+        def raw = ctx.azure.signinlogs.properties.conditional_access_audiences;
+        List items = raw instanceof List ? raw : [raw];
+        List out = new ArrayList();
+        for (item in items) {
+          if (item instanceof Map) {
+            Map entry = new HashMap();
+            for (e in item.entrySet()) {
+              def v = e.getValue();
+              if (v == null || (v instanceof String && v.isEmpty()) || (v instanceof List && v.isEmpty())) {
+                continue;
+              }
+              entry.put(e.getKey(), v);
+            }
+            if (!entry.isEmpty()) {
+              out.add(entry);
+            }
+          } else if (item != null) {
+            String id = item.toString();
+            if (!id.isEmpty()) {
+              Map entry = new HashMap();
+              entry.put('application_id', id);
+              out.add(entry);
+            }
+          }
+        }
+        if (out.isEmpty()) {
+          ctx.azure.signinlogs.properties.remove('conditional_access_audiences');
+        } else {
+          ctx.azure.signinlogs.properties.conditional_access_audiences = out;
+        }
   - set:
       tag: set_event_kind_de80643c
       field: event.kind
